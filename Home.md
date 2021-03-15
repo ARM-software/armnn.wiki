@@ -10,6 +10,7 @@ Consequently Arm NN will from the 21.08 Release at the end of August 2021 no lon
 supported on Ubuntu 16.04 LTS but will instead be supported on Ubuntu 18.04 LTS.
 
 Yours Sincerely
+
 The Arm NN Team
 
 Wiki contents:
