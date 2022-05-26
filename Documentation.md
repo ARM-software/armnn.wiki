@@ -8,3 +8,4 @@ Links to the documentation for each release:
 * [v21.08](https://arm-software.github.io/armnn/21.08/)
 * [v21.11](https://arm-software.github.io/armnn/21.11/)
 * [v22.02](https://arm-software.github.io/armnn/22.02/)
+* [v22.05](https://arm-software.github.io/armnn/22.05/)
