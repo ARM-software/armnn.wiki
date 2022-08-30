@@ -4,7 +4,7 @@ Welcome to the armnn wiki!
 
 **Moving away from 'master' branch to 'main'.**
 
-As part of Arm's commitment to the use of inclusive language we will be moving away from 'master' branch to 'main'. As of now, our 'master' branch will be frozen and we will be using 'main' branch instead.
+As part of Arm's commitment to the use of inclusive language we will be moving away from 'master' branch to 'main'. As of August 30th 2022, our 'master' branch will be frozen and we will be using 'main' branch instead.
 
 Yours Sincerely
 
