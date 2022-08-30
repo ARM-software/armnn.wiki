@@ -2,6 +2,14 @@ Welcome to the armnn wiki!
 
 ## Announcements
 
+**Moving away from 'master' branch to 'main'.**
+
+As part of Arm's commitment to the use of inclusive language we will be moving away from 'master' branch to 'main'. As of now, our 'master' branch will be frozen and we will be using 'main' branch instead.
+
+Yours Sincerely
+
+The Arm NN Team
+
 **Ubuntu 16.04 LTS has reached End of Life.**
 
 Ubuntu Linux 16.04 LTS is no longer be supported by April 30, 2021.
