@@ -14,3 +14,4 @@ Links to the documentation for each release:
 * [v23.02](https://arm-software.github.io/armnn/23.02/)
 * [v23.05](https://arm-software.github.io/armnn/23.05/)
 * [v23.08](https://arm-software.github.io/armnn/23.08/)
+* [v23.11](https://arm-software.github.io/armnn/23.11/)
