@@ -18,3 +18,4 @@ Links to the documentation for each release:
 * [v24.02](https://arm-software.github.io/armnn/24.02/)
 * [v24.05](https://arm-software.github.io/armnn/24.05/)
 * [v24.08](https://arm-software.github.io/armnn/24.08/)
+* [v24.11](https://arm-software.github.io/armnn/24.11/)
